@@ -1,24 +1,26 @@
-# Compare company Open Time
+# Compare open trips and possible schedule changes
 
-Use this after a schedule is awarded. Keep the search read-only. Company openings, crew-posted trips and reserve trades have different rules. Keep them separate. Never pick up, trade, check in, send a request or contact Crew Support as part of this comparison.
+Use this after the award. Ask what the airline calls the available work and which type the person wants to compare. Company openings, crew offers, line exchanges and reserve changes can follow different rules. Keep them separate.
 
-## Get a current picture
+Use only permitted, redacted details the person selects. Work from typed values or the smallest useful excerpt. Never request a full upload or share data with the creator or anyone else. Follow the permission steps in `SKILL.md` before any live access. Keep the comparison read-only. Never claim, drop, trade, bid, check in, join a queue, contact anyone or send a request.
 
-Ask which assignment the crew member would give up, whether dates or bases can change, and what matters most. Check the person’s role, position, qualifications, fleet, base and any airport restrictions. For new trips check every leg, including intermediate stops and deadheads. Keep existing duties in the schedule even if they would be excluded from a new search.
+## Establish the baseline
 
-In the person’s signed-in SkedPlus+ session, or from permitted private excerpts, check these views where available for that crew group.
+Ask what the person would give up, if anything, whether dates or bases can change and which outcome matters most. Check the current period, role, base and applicable qualifications. For pilots these may include seat, equipment and airport restrictions. For flight attendants they may include cabin position, lead duties, language and aircraft qualifications. Verify the requirements for each leg and position, including intermediate stops and positioning travel.
 
-1. **My Schedule** — Open each relevant trip. Include prior and following work, carryovers, training, reserve and other fixed events. Record report and release dates, times and time zones, actual airports, operating and positioning legs, duty periods, layovers, credit and block. Avoid double-counting a carryover shown twice.
-2. **Open Time** — Select the agreed dates, bases, seat and equipment. Clear Trade Only and Crew Posted where shown. Confirm the settings after searching and check every relevant page. Verify that each candidate is company Open Time and unassigned. Preserve suffixes and dates. Read the current key for restricted or incentive postings.
-3. **Reserve Pool** — Check the correct base, equipment, position and period for each affected date on both sides of the proposed swap. Where the report defines the margin as net reserve minus minimum level, a more negative value means a larger shortage. Preserve daily figures, keeping blanks distinct from zero. Staffing alone cannot predict approval.
-4. **Crew Pay** — Verify the applicable month and projected credit if available. Keep any incentive conditional unless its terms and eligibility are confirmed.
+Use whichever of these sources are available and permitted. Mark gaps. Skip checks that do not apply.
+
+1. **Held schedule.** Include adjacent work, carryovers, training, reserve and fixed events. Keep existing duties even if the person would exclude them from a new search. Record report and release dates, times, time zones, airports, duty periods, layovers, credit and flying time. Count a carryover once.
+2. **Available work.** Check agreed dates, bases, role and filters. Verify the posting type, date, full code including suffixes, position, restrictions and observation time. Distinguish an open position from a fully unassigned trip. Identify missing pages or dates. A listed trip may require a ranked request, points, seniority review or a matching exchange.
+3. **Staffing.** If relevant figures are available, match the group and each affected date on both sides. Use the airline’s definition. Where the margin equals net reserves minus the minimum, a more negative value indicates a larger shortage. Preserve daily figures and distinguish a blank from zero. Staffing alone cannot predict approval.
+4. **Credit and pay.** Check the correct pay period, guarantees and any incentive terms. Treat extra pay as conditional unless eligibility and terms are confirmed. Extra credit may not increase pay by the same amount.
 
 ## Compare complete schedules
 
-Remove only the proposed outgoing trip, once. Insert a candidate and test it against the whole remaining schedule. If different dates are acceptable, include those. If requested or useful, test two company trips for one held trip, keeping both replacements in the calendar throughout. Check the end airport, realistic transfers and the next report. Do not assume a calendar gap or credit-only entry proves uninterrupted rest.
+For a pickup, retain every current assignment. For a trade, remove only the outgoing work once. Insert each proposed replacement into a separate copy of the remaining calendar. If two trips for one are permitted, keep both replacements in place throughout the checks. For an entire line exchange, compare both full patterns and verify what happens to leave, training and other fixed commitments. For reserve changes, check availability windows, call type and days off under the applicable exchange rules.
 
-Use the applicable current crew rules and enough duty history for rolling limits. Screen overlap, duty, required rest, days off, monthly credit, qualification, commute and posting restrictions. Separate known conflicts from unresolved checks. Never certify legality. Refer an uncertain rule or final decision to the airline.
+Check overlap, duty, rest, days off, credit limits, qualifications, commute and posting restrictions against current rules for that group. Include enough preceding duty history to assess limits measured over several days. Check actual airports, feasible transfers and the next report. A calendar gap or credit-only entry alone cannot establish uninterrupted rest. Separate known conflicts from unresolved checks. Leave final eligibility and legality decisions to the airline.
 
-Calculate credit and block in minutes. Report replacement totals minus the held trip. For multiple bid periods show each period separately. List dates gained and lost, time away, commute impact and each day’s staffing change. Compare exact-date changes separately from extra workdays or mixed staffing effects.
+Calculate credit and flying time in minutes. Show the proposed schedule minus the original, separately for each affected period. List days gained and lost, time away, commute impact and any staffing tradeoff. Compare same-date options separately from those requiring new workdays.
 
-Give a timestamped shortlist with the strongest choice for the stated goal and the decisive tradeoff. Include any search gaps and trips for which no candidate fit. Refresh availability before relying on a result. An opening may disappear. A schedule change is confirmed only when the airline reflects it.
+Return a timestamped shortlist ranked by the person’s stated goal. Show the decisive tradeoff, missing evidence and any assignment with no suitable match. Distinguish a recommendation from an available or approved change. Remind the person to recheck the listing before acting. Only their airline can confirm the result.

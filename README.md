@@ -1,45 +1,72 @@
 # Bidding Buddy Skills
 
-Plan a SkyWest bid in plain English. Tell Bidding Buddy what you want to protect, compare actual trips, then check what the Preferential Bidding System (PBS) saved. This is one installable skill for pilots and flight attendants, with four practical guides.
+**Free schedule planning for airline pilots and flight attendants.** Tell your AI assistant what matters most. It can help you rank complete schedules, build trip preferences, compare reserve choices, allocate points and understand an award. Start with your own priorities or fictional examples. No work files, account access or sign-in required.
 
-## Install and start
+Bidding Buddy is an independent set of written instructions. It adapts to the bidding method you describe. It has no connection to an airline system of its own. Your AI service may have separate costs and data policies.
 
-**Copy this into a new Codex chat.** You can use the same chat for the first questions.
+## Install and start in Codex
+
+Copy the whole block into a new Codex chat.
 
 ```text
 Use $skill-installer to install https://github.com/wyattmohr2002/bidding-buddy-skills/tree/main/skills/bidding-buddy
-Then read the installed SKILL.md and start Bidding Buddy setup with me now.
-Ask for my bid month, role, base, aircraft or position and group seniority first.
-Next, walk me through SkyWestOnline sign-in and which files to share privately.
-Keep my bid read-only during setup.
+Read the installed SKILL.md and start Bidding Buddy with me now.
+Ask my crew role, bid period and top priority, then how my group bids.
+Keep it text-only. Use no files or computer access for setup.
 ```
 
-If you already installed it, start a chat with `$bidding-buddy Help me set up this month’s bid.` If your client hasn’t picked up the skill yet, restart it and try again. Downloading files by itself won’t start a chat.
+**Already have an earlier version?** Ask Codex to update only the `bidding-buddy` skill from the folder linked above. Have it keep a backup of any personal edits outside the active skills folder. Use one installed copy. If the skill does not appear, restart Codex and open a fresh chat.
 
-**Manual setup** — [Download just the skill](https://github.com/wyattmohr2002/bidding-buddy-skills/releases/latest/download/bidding-buddy.zip) and extract it. For a local Codex install, place the whole `bidding-buddy` folder in `~/.agents/skills/` so the file is `~/.agents/skills/bidding-buddy/SKILL.md`. Keep the references with it. See [OpenAI’s skill guide](https://developers.openai.com/codex/skills/) for other locations. You can also read the guides below without installing anything.
+**Manual install** — [Download the skill ZIP](https://github.com/wyattmohr2002/bidding-buddy-skills/releases/latest/download/bidding-buddy.zip). Extract it and place the entire `bidding-buddy` folder inside `~/.agents/skills/` in your home directory. The file should be at `~/.agents/skills/bidding-buddy/SKILL.md` with the supporting folders next to it. See [Codex skill locations](https://developers.openai.com/codex/skills/) for details.
 
-## What to have ready
+## Run it
 
-- Your bid month, base, crew role, seat and fleet if applicable, and **your rank out of the people in that group**. If you only know your company-wide seniority or don’t know your group rank, you can look it up during setup. Leave out employee IDs.
-- Your group’s **pairing PDF** for the month and **Bid Information**. If you have neither, ask for a walkthrough. Use your normal SkyWestOnline bookmark and sign in yourself in the browser.
-- Any fixed duties, training, leave, prior-month trips that carry over, must-have dates and commute limits. To check an existing bid, have its monthly layers available.
+In a new chat, paste this line. The skill asks a few questions at a time.
 
-**Keep work information private.** Only use material you are permitted to share. Type the relevant numbers or provide cropped, redacted pages in a private session. Keep passwords and verification codes in the airline’s browser window. Never upload work documents, screenshots, employee details or a bid to this repository or its issues.
+```text
+$bidding-buddy Help me plan my next schedule. Start with my goals.
+```
 
-## What you can ask
+Choose your role, bid period and what you most want to protect. Your airline name is optional. If you know how your group bids, say whether you rank schedules, request trips, assign points, bid reserve or combine methods. If you are unsure, describe the choices in general terms.
 
-| Goal | Example to try |
+- **Pilots** can account for seat, fleet, route qualifications, report times and commute buffers when relevant.
+- **Flight attendants** can account for cabin positions, lead duties, languages, equipment eligibility and reserve windows when relevant.
+- **Both** can compare days free, credit, nights away and recovery. Use approximate seniority only if useful and permitted. You can skip any question.
+
+### Try it without work information
+
+```text
+$bidding-buddy I’m a flight attendant ranking two fictional lines.
+I want Saturday free. Line A ends Saturday at 00:20 and gives 8 hours
+of credit. Line B ends Friday at 18:00 and gives 5. Which ranks first?
+```
+
+Line B protects the entire Saturday. Line A gives three more hours of credit but occupies the first 20 minutes of Saturday.
+
+```text
+$bidding-buddy I’m a pilot. Use your fictional commuter example.
+Keep the full weekend off and compare a 10 AM report with 9 AM.
+```
+
+The [worked example](skills/bidding-buddy/references/build-a-bid.md#worked-example) adds one possible departure. An actual commute and eligibility still need checking.
+
+## Other ways to use it
+
+| Guide | Ask your assistant |
 | --- | --- |
-| [Build a line or reserve bid](skills/bidding-buddy/references/build-a-bid.md) | “Build seven layers. Protect full weekends, then try commutable three-days and four-days. Ask before relaxing anything.” |
-| [Compare tradeoffs](skills/bidding-buddy/references/build-a-bid.md#compare-a-commuter-plan) | “How many trips do I gain by reporting an hour earlier? Compare weekday stand-ups before locals. Show me any Saturday returns.” |
-| [Find files and verify PBS](skills/bidding-buddy/references/pbs-browser.md) | “Walk me through each entry. Check the saved layers against our plan after I reopen the bid.” |
-| [Understand an award](skills/bidding-buddy/references/review-an-award.md) | “Compare my final bid, award and Reasons Report. Why did I miss that weekend? What could I change next month?” |
-| [Compare company Open Time](skills/bidding-buddy/references/open-time.md) | “Could two shorter trips replace my four-day? Compare days home, credit, rest and staffing without making a trade.” |
+| [Build a bid](skills/bidding-buddy/references/build-a-bid.md) | “I have 100 points in increments of ten. Show two ways to balance my top three priorities.” |
+| [Check a bid](skills/bidding-buddy/references/browser.md) | “Give me a checklist to verify my choices myself before the deadline.” |
+| [Review an award](skills/bidding-buddy/references/review-an-award.md) | “I wanted full weekends but got individual days off. What can I check privately?” |
+| [Compare open time](skills/bidding-buddy/references/open-time.md) | “Show me how to compare one four-day trip against two shorter ones without making a trade.” |
 
-## Before working in PBS
+## Your information and your choices
 
-Some edits **save immediately**, including changes that look like ordinary calendar clicks. Start with a read-only plan. If your assistant has browser access, it can check the current screen and enter specific changes after your approval. Otherwise it can guide you one step at a time. Any separate final submission stays with you. Open Time comparisons never send a request or trade a trip.
+**Keep internal airline material out of chat.** No company documents, passwords, crew lists or employee identifiers are needed. Never put work records in this repository or its issues. If unsure what you may share, stick with personal goals or fictional examples. Removing names alone does not establish permission.
 
-This is an independent guide, unaffiliated with SkyWest. Check current company instructions, deadlines and saved choices. A list of possible trips cannot guarantee a legal schedule or an award.
+This skill contains instructions and fictional examples. It has no collection endpoint or tracking code. It does not direct your information to the author. What you share with your AI provider is subject to that provider’s policies and your employer’s rules.
 
-[Read the full skill instructions](skills/bidding-buddy/SKILL.md) · [Browse the four guides](skills/bidding-buddy/references)
+**Computer use is off by default.** You can do every planning exercise yourself. For optional assistance, the airline must permit the specific use, your AI client must support it, and you choose the scope. Viewing a page and making a live change need separate approvals. Changes can save immediately. You handle sign-in and final submission. You can stop at any time.
+
+Check the current rules, deadline, saved choices and official result yourself. No outcome is guaranteed. Support for planning across airlines does not imply verified access or automated bidding at every airline.
+
+[Read the skill instructions](skills/bidding-buddy/SKILL.md) · [Browse all four guides](skills/bidding-buddy/references)

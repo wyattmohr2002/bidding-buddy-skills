@@ -1,57 +1,68 @@
 # Build a bid the crew member can check
 
-Use the current SkyWest PBS guide, bid information and controls available to this crew group. Cite the source and page or screen behind each consequential choice. If a setting is missing or ambiguous, mark that step unresolved and explain what to check. Never invent a menu choice or convert a past seniority cutoff into odds.
+Follow the information and consent rules in `SKILL.md`. Start with personal priorities or fictional examples. When permitted details are available, match the period, crew group and bidding method. For each rule that changes the recommendation, cite the relevant source or crew member’s statement. Distinguish a personal preference from a system rule. If sources conflict, explain what depends on the answer and what the bidder can check privately.
 
 ## Decide what gives first
 
-Rank the goals in the crew member’s words. Separate fixed assignments and qualifications from personal priorities and flexible wishes. Ask which matters more when they conflict. Would they take reserve to keep a particular weekend free, or accept working it to pursue a line of trips? Keep a firm personal request in every proposed fallback unless they change it. Explain that PBS can still award a different result.
+Ask for the most important outcome, what the person refuses to request, and the first compromise they would accept. Confirm the order in one sentence. Keep firm requests in every proposed fallback until the person changes them. Even a firm request can go unmet in an award.
 
-Translate “weekends” into actual dates. Ask whether Friday evening, Monday morning or travel home counts. Maximizing weekend days can favor three isolated days over one full weekend. Request both dates when the pair matters. Check the guide’s order for same-layer tie breakers. The usual order is total days off, longest block off, weekend days off, then credit. These choose among solutions within a layer. They do not force a later layer to get a better weekend.
+Turn “weekends off” into dates. Check whether Friday evening, Monday morning or travel home counts. Three isolated weekend days may be less useful than one complete weekend. Count both measures. If a regular schedule and reserve are options, ask which the person prefers when only one protects those dates.
+
+Check which qualifications affect eligibility. For pilots these might include seat, fleet or an airport restriction. For flight attendants they might include cabin position, language or another qualification. Check whether a position applies to the whole schedule or individual trips. Use the person’s own group labels. Mark uncertain eligibility separately.
 
 ## Check actual departures
 
-1. Match the trip package to period, base, equipment and position as applicable. Identify each pairing (trip) by its full code and start date. Keep separate departures of a repeating code. Flag missing dates, pages and uncertain qualifications.
-2. Check each trip from report through release, including overnight returns, carryover at both ends of the month, time zones, fixed duties and commute buffers. Check all legs for restrictions. A Friday start can cost Saturday. A report window applies to the start of the pairing and a release window to the end.
-3. Compare credit, flying time, duty periods, calendar days touched and nights away separately. Calculate in minutes. Include existing credit once when comparing a possible schedule with the current monthly credit limits.
-4. For stand-ups or split duties, verify the actual classification. A single duty spanning two dates is a clue. Search separately from ordinary one- and two-day trips. Avoid combining split-duty inclusion with Report Between or Release Between in one layer. Check the actual times of each result. Do not rely on a layover filter to screen stand-ups.
+- Match each trip to its full code and start date, keeping repeated departures distinct. Include position or another identifier if needed to distinguish choices. Flag missing pages or dates.
+- Check report through release in the stated time zones. Include intermediate legs, travel as a passenger for work, overnight returns, work across period boundaries, training, leave and other fixed duties. A Friday start can cost Saturday.
+- Track credited time, flying time, duty time, calendar days touched and nights away separately. Add hours and minutes in minutes. Confirm the units for decimal credit. Count preassigned credit once and use the supplied rule for trips crossing periods.
+- For split duties or overnight turns, verify the classification in the supplied material. Check actual times even when a filter appears to match. Compare weekday starts with trips entirely on weekdays. A Friday-to-Saturday trip passes only the first test.
 
-When asked to compare stand-up options, clarify whether weekday starts or entirely weekday trips count. Compare no stand-ups, qualifying weekday stand-ups and all eligible stand-ups under the same firm date requests. Show the extra departures, weekend dates touched and credit per duty in each version. A Friday-to-Saturday trip passes only the weekday-start test. If PBS cannot express the narrower selection, check individual dated choices before proposing a broad inclusion.
+## Use the bidding method the crew member describes
 
-## Draft the layers in order
+A system name alone does not establish the rules. If the method is unclear, ask what the person can select and how the choices are ordered. A fictional example is enough to start. While that is unresolved, compare the options against the person’s goals and list the decisions still open. Do not invent live entries, limits or trip counts.
 
-For each layer, list the exact proposed entries, dates off, trip choices, schedule settings, what changes and which goal could be lost. Use the crew member’s current PBS labels and values. Separate alternative plans from layers in one plan.
+### Rank complete schedules
 
-**Regular line.** Start with the best choices. Within a continuous set of regular layers, earlier trips stay available. A tighter filter later cannot retract them. Put favorites in their own earlier layer if they should beat broader choices. A dated selection can override a day-off request. Flag that conflict before proposing entry. An undated code can add other departures.
+When the person chooses among prebuilt schedules, compare each schedule as a whole. Keep the original line identifier and include all duties, reserve days and carryover. Separate confirmed conflicts from unanswered questions. Flag any line that crosses a firm date and explain where. Do not remove an inconvenient trip to make a line fit.
 
-For ordinary positive filters, repeated lengths are alternatives while different properties generally narrow the search together. Check the resulting trip list, especially for exclusions and split duties. Establish any requested limits on consecutive workdays, recovery and credit at the start. Repeat settings where required and widen only as agreed. Never add a waiver, reset prior choices or change an existing layer’s type by inference. Changing type can erase entries.
+Rank acceptable lines by the agreed priorities in order. For example, sort first by complete weekends free, then by feasible commutes, then by credit if that is the chosen order. Show the deciding difference between adjacent choices and call out ties. Check any required number of rankings and what happens to unranked lines. If too few meet the firm requests, show the shortfall and ask before adding a compromise.
 
-**Reserve.** Build each reserve layer independently. Repeat all intended dates and call preferences. One unavailable Must Off date or required call type can defeat that layer. Prefer Off can be missed even if the layer succeeds. Check eligible call types and current reserve rules. Offer a softer final fallback only if acceptable. Explain that Avoid Reserve can sacrifice dates or trip preferences to pursue a line. Use it only by explicit choice.
+### Request preferences or build layers
 
-**Special controls.** Check the current guide before using Clear Award, Try to Finish or a waiver. A reset can change which earlier choices count. A waiver can continue across layers. Explain exactly what carries forward. For flight attendants, check position on specific trips separately from a general position request. Verify the current eligibility, seniority and layer limits for any crew preference without collecting other employees’ IDs.
+Map each goal to an available control using its exact label, value and scope. Check how the system combines multiple filters, handles exclusions, breaks ties and resolves conflicts between a dated trip and a day off. Compare the resulting list with the intended departures. Selecting a repeating code can include unwanted dates if the system treats it as a monthly request.
+
+If the system uses layers, confirm their number and how earlier choices carry forward. When trips accumulate, place favorites first and show newly added and cumulative unique departures at each step. A later narrow search may leave earlier trips available. When layers stand alone, repeat the requests needed in each and count each separately. If the system uses one ordered list, give the proposed order and explain each fallback.
+
+For each step show what stays, what changes and which goal could be lost. Check whether settings for credit, recovery or consecutive workdays persist. Verify the documented effects of resets, waivers and changes of bid type before considering them. Never assume the bidder accepts one.
+
+### Allocate points
+
+Check the supplied budget, allowed increments, maximum per choice, scoring direction and treatment of ties or unused points. Ask whether points apply to individual trips, dates or broader preferences. If a fictional system requires all 100 points in tens and higher values express stronger preferences, an illustrative split could give 60 to the top choice, 30 to the next and 10 to the third. Show the sum and remaining balance. Check whether overlapping requests score together before recommending a split. Points alone cannot establish award odds.
+
+### Compare reserve options
+
+Confirm whether reserve is assigned, requested separately or mixed with regular choices. Use the supplied call periods, report limits, days-off rules and qualifications. Check whether a request is required or preferred and what happens when it cannot be met. Compare the effect on protected dates and travel to base. If reserve choices are independent, repeat the intended dates and call preferences for each. Show a softer fallback only if the bidder accepts it.
 
 ## Compare a commuter plan
 
-For a seven-layer request, a possible progression is preferred three-day trips on the best start days, other three-days, four-days, a later final release, an earlier first report, acceptable split duties, then locals. Get the bidder’s order first. Translate each step into actual available controls. Show which lengths and days must be included together in a new search. Keep firm dates in force. Use a separate plan if a change must exclude earlier choices.
-
-For example, test an earliest report of 09:00 against 10:00 with the same release limit and other filters. List the newly reachable departures and check the commute flight, transfer buffer and return trip. If flight details are missing, call them time matches. Do not promise a connection. Where a pairing crosses midnight, preserve the actual local release date even if PBS groups it under another date.
-
-When the goal is back-to-back trips followed by recovery days, build at least one dated calendar if possible. Check each connection, work stretch, rest interval, following duty and monthly credit. A global minimum gap between work blocks can also exclude desired combinations elsewhere. Show which request you would ease first if no combination works.
+Change one limit at a time. Keep all other requests fixed. List the departures gained and lost, then check travel to base, transfer buffers, the trip home and the next duty. Without the travel details, describe matches as time matches. For back-to-back trips, build a dated calendar and check the gap against the supplied recovery requirements. A minimum gap applied everywhere might also rule out a desired combination.
 
 ## Worked example
 
-In a fictional month, Saturday the 12th and Sunday the 13th matter most. The bidder wants a regular line, likes two specific locals, accepts ordinary two-days, then verified stand-ups. The bidder would give up the stand-ups before losing that weekend.
+In this fictional January 2027 excerpt, all times are local to the base. The bidder wants Saturday the 9th and Sunday the 10th completely free. Report must be at or after 10:00 and final release by 19:00 on the release date. The bidder asks what changes with a 09:00 report limit. The five rows below are the entire comparison set. Credit is in hours and minutes.
 
-| Layer | Proposed requests | What changes |
-| --- | --- | --- |
-| 1 | Request the 12th and 13th off. Select only the two favorite dated locals on the 4th and 8th. | Favorites get first consideration. |
-| 2 | Keep both dates off. Add ordinary one-day trips. | More locals qualify. |
-| 3 | Keep both dates off. Add ordinary two-day trips. | Nights away become possible. |
-| 4 | Keep both dates off. Include verified stand-ups. | Overnight duties become possible. |
+| Trip | Report | Release | Credit | Result |
+| --- | --- | --- | --- | --- |
+| A7 | Jan 4 10:10 | Jan 4 17:30 | 5:40 | Both plans |
+| B2 | Jan 6 09:30 | Jan 6 18:10 | 6:15 | Earlier report only |
+| C3 | Jan 8 10:15 | Jan 9 00:25 | 7:20 | Touches Saturday |
+| A7 | Jan 11 10:10 | Jan 11 17:30 | 5:40 | Both plans |
+| D4 | Jan 12 09:05 | Jan 12 19:15 | 6:30 | Releases too late |
 
-Check the trip list for a stand-up reporting on the 11th and releasing on the 12th. If it appears, resolve the conflict or present the version without that layer. Substitute actual verified trip codes and dates only for a real plan.
+The earlier report adds one departure, B2 on January 6. The count rises from two to three. Both A7 dates count. Together they carry 11 hours 20 minutes of credit. Adding B2 brings the sum across matching trips to 17 hours 35 minutes. Travel, eligibility, rest and monthly requirements remain unchecked. This sum cannot establish a workable schedule.
+
+If the bidder ranks complete lines, use these results to check the lines containing those trips. A line containing C3 still conflicts with the protected weekend even if it also contains both A7 departures.
 
 ## Stress-test the result
 
-Report newly added and cumulative unique departures per regular layer when measurable. Explain any layer adding none. A change in how trips fit together can help even with the same count. Compare with PBS and flag mismatches.
-
-Test a possible combination against overlap, rest, work blocks, credit, fixed duties and protected dates. Overlapping alternatives can both be requested but cannot both be flown at once. If the favorites disappear, show what remains. If the last layer still looks too narrow, identify the smallest useful concession and ask before adopting it. State what remains unknown. A large trip count proves neither a workable schedule nor an award.
+Test a possible calendar for overlap, rest, credit, work stretches, qualifications and protected dates using the supplied evidence. Remove the favorites from a copy of the comparison and show what remains. Explain any step that adds no choices. If the plan falls short, show the smallest useful concession and what it gains. Keep it separate from the proposed bid until the bidder agrees. List missing checks and avoid promising legality, a commute or an award.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Bidding Buddy"
-  short_description: "Plan and check your SkyWest monthly PBS bid"
-  default_prompt: "Use $bidding-buddy to start my SkyWest bid, ask about my base and seniority, and guide me through sign-in and files."
+  short_description: "Plan airline bids for pilots and flight attendants"
+  default_prompt: "Use $bidding-buddy to help plan my next schedule bid. Start with my role and goals. Keep it text-only."
