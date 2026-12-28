@@ -1,6 +1,6 @@
 # Build a bid the crew member can check
 
-Follow the information and consent rules in `SKILL.md`. Start with personal priorities or fictional examples. When permitted details are available, match the period, crew group and bidding method. For each rule that changes the recommendation, cite the relevant source or crew member’s statement. Distinguish a personal preference from a system rule. If sources conflict, explain what depends on the answer and what the bidder can check privately.
+Start with personal priorities. Use fictional schedules, labels and practice rules only. Keep the period, role and method consistent within an example. Give the crew member private questions for anything that would depend on their employer’s rules.
 
 ## Decide what gives first
 
@@ -8,18 +8,18 @@ Ask for the most important outcome, what the person refuses to request, and the 
 
 Turn “weekends off” into dates. Check whether Friday evening, Monday morning or travel home counts. Three isolated weekend days may be less useful than one complete weekend. Count both measures. If a regular schedule and reserve are options, ask which the person prefers when only one protects those dates.
 
-Check which qualifications affect eligibility. For pilots these might include seat, fleet or an airport restriction. For flight attendants they might include cabin position, language or another qualification. Check whether a position applies to the whole schedule or individual trips. Use the person’s own group labels. Mark uncertain eligibility separately.
+Remind the person to check eligibility privately. For pilots this might include seat, fleet or an airport restriction. For flight attendants it might include cabin position, language or another qualification. In an exercise, label eligibility as assumed or unknown. Check whether a fictional position applies to the whole schedule or individual trips.
 
-## Check actual departures
+## Compare fictional departures
 
-- Match each trip to its full code and start date, keeping repeated departures distinct. Include position or another identifier if needed to distinguish choices. Flag missing pages or dates.
+- Match each trip to a made-up code and start date, keeping repeated departures distinct. Flag missing times or dates.
 - Check report through release in the stated time zones. Include intermediate legs, travel as a passenger for work, overnight returns, work across period boundaries, training, leave and other fixed duties. A Friday start can cost Saturday.
-- Track credited time, flying time, duty time, calendar days touched and nights away separately. Add hours and minutes in minutes. Confirm the units for decimal credit. Count preassigned credit once and use the supplied rule for trips crossing periods.
-- For split duties or overnight turns, verify the classification in the supplied material. Check actual times even when a filter appears to match. Compare weekday starts with trips entirely on weekdays. A Friday-to-Saturday trip passes only the first test.
+- Track credited time, flying time, duty time, calendar days touched and nights away separately. Calculate in minutes. Confirm the units for decimal credit. Count preassigned credit once and use the scenario’s rule for trips crossing periods.
+- For split duties or overnight turns, use the classification defined in the example. Check times even when a filter appears to match. Compare weekday starts with trips entirely on weekdays. A Friday-to-Saturday trip passes only the first test.
 
 ## Use the bidding method the crew member describes
 
-A system name alone does not establish the rules. If the method is unclear, ask what the person can select and how the choices are ordered. A fictional example is enough to start. While that is unresolved, compare the options against the person’s goals and list the decisions still open. Do not invent live entries, limits or trip counts.
+A system name alone does not establish the rules. If the method is unclear, ask whether the person chooses trips or entire schedules. A fictional example is enough to start. While that is unresolved, compare the options against the person’s goals and list the decisions still open.
 
 ### Rank complete schedules
 
@@ -29,23 +29,23 @@ Rank acceptable lines by the agreed priorities in order. For example, sort first
 
 ### Request preferences or build layers
 
-Map each goal to an available control using its exact label, value and scope. Check how the system combines multiple filters, handles exclusions, breaks ties and resolves conflicts between a dated trip and a day off. Compare the resulting list with the intended departures. Selecting a repeating code can include unwanted dates if the system treats it as a monthly request.
+Map each goal to a type of preference and show its scope. Vary how a fictional system combines filters, handles exclusions, breaks ties and resolves conflicts between a dated trip and a day off. Compare the resulting list with the intended departures. A repeating code can include unwanted dates if the example treats it as a monthly request.
 
 If the system uses layers, confirm their number and how earlier choices carry forward. When trips accumulate, place favorites first and show newly added and cumulative unique departures at each step. A later narrow search may leave earlier trips available. When layers stand alone, repeat the requests needed in each and count each separately. If the system uses one ordered list, give the proposed order and explain each fallback.
 
-For each step show what stays, what changes and which goal could be lost. Check whether settings for credit, recovery or consecutive workdays persist. Verify the documented effects of resets, waivers and changes of bid type before considering them. Never assume the bidder accepts one.
+For each step show what stays, what changes and which goal could be lost. Check whether settings for credit, recovery or consecutive workdays persist. Explain the possible effects of resets, waivers and changes of bid type before considering them. Never assume the bidder accepts one.
 
 ### Allocate points
 
-Check the supplied budget, allowed increments, maximum per choice, scoring direction and treatment of ties or unused points. Ask whether points apply to individual trips, dates or broader preferences. If a fictional system requires all 100 points in tens and higher values express stronger preferences, an illustrative split could give 60 to the top choice, 30 to the next and 10 to the third. Show the sum and remaining balance. Check whether overlapping requests score together before recommending a split. Points alone cannot establish award odds.
+Check the practice budget, allowed increments, maximum per choice, scoring direction and treatment of ties or unused points. Ask whether points apply to individual trips, dates or broader preferences. If a fictional system requires all 100 points in tens and higher values express stronger preferences, an illustrative split could give 60 to the top choice, 30 to the next and 10 to the third. Show the sum and remaining balance. Check whether overlapping requests score together before recommending a split. Points alone cannot establish award odds.
 
 ### Compare reserve options
 
-Confirm whether reserve is assigned, requested separately or mixed with regular choices. Use the supplied call periods, report limits, days-off rules and qualifications. Check whether a request is required or preferred and what happens when it cannot be met. Compare the effect on protected dates and travel to base. If reserve choices are independent, repeat the intended dates and call preferences for each. Show a softer fallback only if the bidder accepts it.
+Confirm whether reserve is assigned, requested separately or mixed with regular choices. Use the fictional call periods, report limits, days-off rules and qualifications. Check whether a request is required or preferred and what happens when it cannot be met. Compare the effect on protected dates and travel to base. If reserve choices are independent, repeat the intended dates and call preferences for each. Show a softer fallback only if the bidder accepts it.
 
 ## Compare a commuter plan
 
-Change one limit at a time. Keep all other requests fixed. List the departures gained and lost, then check travel to base, transfer buffers, the trip home and the next duty. Without the travel details, describe matches as time matches. For back-to-back trips, build a dated calendar and check the gap against the supplied recovery requirements. A minimum gap applied everywhere might also rule out a desired combination.
+Change one limit at a time. Keep all other requests fixed. List the departures gained and lost, then check travel to base, transfer buffers, the trip home and the next duty. Without the travel details, describe matches as time matches. For back-to-back trips, build a dated calendar and check the gap against the fictional recovery requirements. A minimum gap applied everywhere might also rule out a desired combination.
 
 ## Worked example
 
@@ -65,4 +65,4 @@ If the bidder ranks complete lines, use these results to check the lines contain
 
 ## Stress-test the result
 
-Test a possible calendar for overlap, rest, credit, work stretches, qualifications and protected dates using the supplied evidence. Remove the favorites from a copy of the comparison and show what remains. Explain any step that adds no choices. If the plan falls short, show the smallest useful concession and what it gains. Keep it separate from the proposed bid until the bidder agrees. List missing checks and avoid promising legality, a commute or an award.
+Test a possible calendar for overlap, rest, credit, work stretches, qualifications and protected dates using the fictional scenario. Remove the favorites from a copy of the comparison and show what remains. Explain any step that adds no choices. If the plan falls short, show the smallest useful concession and what it gains. Keep it separate from the proposed bid until the bidder agrees. List missing checks and avoid promising legality, a commute or an award.

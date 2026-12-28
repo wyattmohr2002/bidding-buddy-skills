@@ -1,4 +1,4 @@
 interface:
   display_name: "Bidding Buddy"
-  short_description: "Plan airline bids for pilots and flight attendants"
-  default_prompt: "Use $bidding-buddy to help plan my next schedule bid. Start with my role and goals. Keep it text-only."
+  short_description: "Independent bid planning for pilots and cabin crew"
+  default_prompt: "Use $bidding-buddy to plan a schedule from my goals and fictional examples. Ask my crew role and top priority."

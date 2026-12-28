@@ -1,38 +1,36 @@
-# Why did I get this schedule?
+# Learn from a schedule
 
-Lead with the biggest result for the crew member, the best supported explanation and one useful change for next time. Explain the airline’s own terms as you go. A pilot and a flight attendant at the same airline may bid under different rules.
+Help a pilot or flight attendant turn a general outcome into a better plan for next time. Work entirely in conversation. The person can describe a preference or outcome in their own words, such as “I had plenty of days off but rarely had a whole weekend.” Keep employer information and actual schedule details private. Use invented examples for all comparisons. Do not request or inspect records, open accounts, enter bids or take any action outside the conversation.
 
-Keep this review read-only. Use only permitted, redacted details the person chooses to provide. Typed values or a small excerpt may be enough. Never request a full upload or send anything to the skill creator or anyone else. Follow the permission steps in `SKILL.md` before any live access. A review never authorizes a bid change, appeal or message.
+## Questions to think through privately
 
-## Match the evidence
+Offer the few questions that fit. The person can keep their answers to themselves.
 
-1. Identify the award round, bid period, base, role and relevant group. Check seat, equipment, cabin position, language or other qualifications only where they affect eligibility. Match the applicable guide or notice to that group and period.
-2. Separate the original award from later schedule changes. A pickup, reassignment or reserve call can explain a difference between the initial award and today’s calendar.
-3. Identify the bid in effect when that round closed. A draft supports a comparison with the draft. It cannot establish what the system processed. Check whether a standing choice, default or later revision applied.
-4. Write down the original priorities in order, including acceptable fallbacks. Flag goals added after closing. Account for duties crossing period boundaries, training, leave and other fixed assignments. A cropped day is unknown.
-5. Match each trip by full code and start date, or each prebuilt schedule by line number, period and version. Check the actual release date and time zone when measuring a weekend or commute. Keep pay credit, flying time, duty and nights away separate.
+- What mattered most when you made the plan? Has that changed since?
+- Was your goal a particular pair of days together, a large total of days off or fewer stretches away from home?
+- Did a late return or an early start make a day off less useful? How much time would you want on either side?
+- Did the original schedule miss the goal, or did a later change affect it?
+- If you were on reserve, did being available for a call prevent your plans even when you never worked a trip?
+- Which compromise would you accept next time? Which one would defeat the purpose?
 
-You can describe outcomes from an award alone. If an explanation is missing, say which small piece of evidence could distinguish the plausible causes. Never assume a more senior bidder took a trip simply because the person missed it.
+## Compare two fictional outcomes
 
-## Trace the decision
+Imagine a pilot or flight attendant who wants one uninterrupted weekend with family. These invented patterns cover two weekends. A free day means the whole day is free of work and call obligations.
 
-For each important goal, show what was wanted, where it appeared in the bid and what was awarded. Mark it met, partly met, missed or unknown. Cite the relevant page, row or field when available. Distinguish a reason stated by the airline from an inference.
+| Pattern | First weekend | Second weekend | Free weekend days | Whole weekends free |
+| --- | --- | --- | --- | --- |
+| Fern | Saturday free, Sunday busy | Saturday busy, Sunday free | 2 | 0 |
+| Meadow | Both days free | Both days busy | 2 | 1 |
 
-| How the person bid | What to inspect |
-| --- | --- |
-| Ranked prebuilt lines | Compare the awarded line with higher choices in the submitted order. Check eligibility, available positions, ties and documented skips. Distinguish a less desirable line from an adjustment made to that line after award. |
-| Layers of trip requests | Trace the first layer that admitted each dated trip, any later restrictions or resets and the layer that completed the schedule, if known. Check whether choices carry forward or each layer starts fresh. Count a departure once even if rejected several times. |
-| Points or weighted preferences | Check what points mean, how priorities combine, whether repeated requests count and how ties are resolved. Recalculate only documented components. A high weight may still lose to several smaller preferences or a required constraint. |
-| Reserve | Compare requested and awarded days off, availability periods and call types where used. Distinguish mandatory conditions from preferences. Separate assignment to reserve from work assigned while on reserve. |
+Meadow fits the stated goal. Fern could be better for someone who wants time with family every weekend. Both have the same total. If Meadow includes a Friday duty ending Saturday morning, the first weekend no longer counts as fully free. If Saturday is on call, it also fails this person’s definition.
 
-For a mixed system, follow the documented order of decisions. For example, winning a line and then bidding for open positions can be two separate rounds.
+## Turn the lesson into a planning choice
 
-If a report cites seniority, apply that finding only to the stated choice and round. For overlap, rest, duty or credit limits, identify the competing duty and confirm the applicable rule before calculating a shortfall. Rejection of a proposed combination does not establish a violation in the final schedule. For coverage or a fallback, show which preference changed. Decode only labels supported by the matching guide.
+Use the approach that fits the person’s general preference. These are thinking exercises. Rules and available choices vary.
 
-**Example.** A bidder wanted complete weekends. The bid rewarded individual weekend days off. A Friday trip ends on Saturday morning. Show that the Saturday is occupied even though the trip began on Friday. Explain how to ask for both days together if supported. The wording alone cannot explain why that trip was assigned.
+- **Ranking prebuilt schedules.** Compare the complete patterns before ranking them in a practice exercise. Think about whether a less convenient trip elsewhere in Meadow is worth the full weekend.
+- **Points or preferences.** Imagine giving one point for every free weekend day. Fern and Meadow tie. Giving one extra point for a complete weekend breaks that tie. This is a personal way to compare options, with no claim about how an employer scores them.
+- **Layers of choices.** Imagine starting with complete weekends and accepting isolated days later. Decide whether that fallback still has value. Keep a firm requirement in every practice option.
+- **Reserve.** Count time spent available for a call separately from time entirely free. Decide which one matters for the goal.
 
-## Use history carefully
-
-Use comparable, permitted anonymous totals only. Check role, base, group, award round and the meaning of the rank column. Define the outcome, such as both days of at least one weekend off. Give counts, total observations, periods covered, gaps and possible repeat bidders. Past awards alone cannot establish demand or personal odds.
-
-End with one or two changes grounded in the findings. For example, move an acceptable weekend-free line higher, adjust a documented weight or add nonoverlapping trip alternatives. Preserve firm requests. Ask which tradeoff the bidder would accept before building a new plan.
+Finish with one plain statement of what worked, what fell short and one change to consider. For example, “Next time, I’ll compare whole weekends first and use total days off to break a tie.” Leave the cause of an actual award unknown. A general outcome cannot establish seniority effects, demand, eligibility or future odds.

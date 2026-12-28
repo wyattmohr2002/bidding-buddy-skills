@@ -1,26 +1,36 @@
-# Compare open trips and possible schedule changes
+# Practice comparing schedule changes
 
-Use this after the award. Ask what the airline calls the available work and which type the person wants to compare. Company openings, crew offers, line exchanges and reserve changes can follow different rules. Keep them separate.
+Use fictional options to help a pilot or flight attendant decide what would make extra work or a different pattern worthwhile. Stay entirely in conversation. The person may describe general priorities in their own words. Keep employer information, real openings and actual schedules private. Never seek records, access accounts, look for openings, arrange changes or send messages.
 
-Use only permitted, redacted details the person selects. Work from typed values or the smallest useful excerpt. Never request a full upload or share data with the creator or anyone else. Follow the permission steps in `SKILL.md` before any live access. Keep the comparison read-only. Never claim, drop, trade, bid, check in, join a queue, contact anyone or send a request.
+## What would make a change worthwhile?
 
-## Establish the baseline
+Offer these questions for private reflection. No details need to be shared.
 
-Ask what the person would give up, if anything, whether dates or bases can change and which outcome matters most. Check the current period, role, base and applicable qualifications. For pilots these may include seat, equipment and airport restrictions. For flight attendants they may include cabin position, lead duties, language and aircraft qualifications. Verify the requirements for each leg and position, including intermediate stops and positioning travel.
+- Do you want more time at home, fewer commutes, more credit or a particular stretch of free time?
+- Would you add work, replace an existing trip or consider a different schedule for the whole period?
+- Would an extra trip to work outweigh a shorter stretch away? Would a return after midnight spoil a free day?
+- Is time on call useful for your plans, or do you need uninterrupted time off?
+- Are there limits on the work you can consider? A pilot might think about seat or aircraft qualifications. A flight attendant might think about cabin duties or language requirements. Leave the details private.
 
-Use whichever of these sources are available and permitted. Mark gaps. Skip checks that do not apply.
+## Try three invented choices
 
-1. **Held schedule.** Include adjacent work, carryovers, training, reserve and fixed events. Keep existing duties even if the person would exclude them from a new search. Record report and release dates, times, time zones, airports, duty periods, layovers, credit and flying time. Count a carryover once.
-2. **Available work.** Check agreed dates, bases, role and filters. Verify the posting type, date, full code including suffixes, position, restrictions and observation time. Distinguish an open position from a fully unassigned trip. Identify missing pages or dates. A listed trip may require a ranked request, points, seniority review or a matching exchange.
-3. **Staffing.** If relevant figures are available, match the group and each affected date on both sides. Use the airline’s definition. Where the margin equals net reserves minus the minimum, a more negative value indicates a larger shortage. Preserve daily figures and distinguish a blank from zero. Staffing alone cannot predict approval.
-4. **Credit and pay.** Check the correct pay period, guarantees and any incentive terms. Treat extra pay as conditional unless eligibility and terms are confirmed. Extra credit may not increase pay by the same amount.
+Imagine someone whose first priority is a free Wednesday and whose second is more credit. Credit is a way of valuing work and can differ from hours worked or pay. In this exercise, every trip starts and ends within the days shown. All other commitments stay the same.
 
-## Compare complete schedules
+| Pattern | Workdays | Credit | Change from Birch | Wednesday free |
+| --- | --- | --- | --- | --- |
+| Birch, the starting plan | Monday and Tuesday | 10 hours | None | Yes |
+| Cedar, replace Birch | Tuesday and Wednesday | 12 hours | Gain 2 hours | No |
+| Elm, keep Birch and add a day | Monday, Tuesday and Thursday | 14 hours | Gain 4 hours | Yes |
+| Pine, replace Birch with two short trips | Monday and Thursday | 11 hours | Gain 1 hour | Yes |
 
-For a pickup, retain every current assignment. For a trade, remove only the outgoing work once. Insert each proposed replacement into a separate copy of the remaining calendar. If two trips for one are permitted, keep both replacements in place throughout the checks. For an entire line exchange, compare both full patterns and verify what happens to leave, training and other fixed commitments. For reserve changes, check availability windows, call type and days off under the applicable exchange rules.
+Elm offers the most credit while preserving Wednesday. It costs Thursday and adds a workday. Pine keeps two workdays and frees Tuesday, but two separate trips may mean another commute. Cedar frees Monday at the cost of the protected day. Keeping Birch makes sense if both Wednesday and Thursday matter.
 
-Check overlap, duty, rest, days off, credit limits, qualifications, commute and posting restrictions against current rules for that group. Include enough preceding duty history to assess limits measured over several days. Check actual airports, feasible transfers and the next report. A calendar gap or credit-only entry alone cannot establish uninterrupted rest. Separate known conflicts from unresolved checks. Leave final eligibility and legality decisions to the airline.
+Now change just one assumption. Imagine any Wednesday without a trip is spent on reserve, available for a call. None of the choices then provides a free Wednesday. A day without a planned trip can still be committed.
 
-Calculate credit and flying time in minutes. Show the proposed schedule minus the original, separately for each affected period. List days gained and lost, time away, commute impact and any staffing tradeoff. Compare same-date options separately from those requiring new workdays.
+## Check the whole pattern
 
-Return a timestamped shortlist ranked by the person’s stated goal. Show the decisive tradeoff, missing evidence and any assignment with no suitable match. Distinguish a recommendation from an available or approved change. Remind the person to recheck the listing before acting. Only their airline can confirm the result.
+For another fictional comparison, keep all unrelated duties in place. For extra work, add it to the starting plan. For a replacement, remove the old work once and include every proposed replacement together. For whole schedules, compare the same span of days, including work that crosses either boundary.
+
+Count days gained and lost, nights away, separate commutes and time available between duties. For credit, subtract the original total from the proposed total. Keep different periods separate. A clear calendar gap alone cannot establish rest, eligibility or permission to work.
+
+End with the option that best matches the stated goal and the main sacrifice. Include keeping the original plan. Make no claim about real availability, pay, approval or legality.
