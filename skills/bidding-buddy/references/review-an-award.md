@@ -4,6 +4,8 @@ Help a pilot or flight attendant turn a general outcome into a better plan for n
 
 ## Questions to think through privately
 
+For a layered example, follow the same dated trip across layers. Distinguish first inclusion from the point where the complete line fit. Recreate the smallest hypothetical change that could explain the outcome. Use the [seven-layer exercise](seven-layers.md) to demonstrate. A later completion does not by itself mean an earlier preference was ignored.
+
 Offer the few questions that fit. The person can keep their answers to themselves.
 
 - What mattered most when you made the plan? Has that changed since?

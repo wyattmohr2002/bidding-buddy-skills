@@ -29,6 +29,8 @@ Rank acceptable lines by the agreed priorities in order. For example, sort first
 
 ### Request preferences or build layers
 
+For a PBS plan, first teach [the seven-layer walkthrough](seven-layers.md). It includes a complete month exercise, a reserve alternative, counting checks and recovery when a favorite disappears. Use the person's actual number of preference levels only if known in broad terms. Never invent an employer's rules.
+
 Map each goal to a type of preference and show its scope. Vary how a fictional system combines filters, handles exclusions, breaks ties and resolves conflicts between a dated trip and a day off. Compare the resulting list with the intended departures. A repeating code can include unwanted dates if the example treats it as a monthly request.
 
 If the system uses layers, confirm their number and how earlier choices carry forward. When trips accumulate, place favorites first and show newly added and cumulative unique departures at each step. A later narrow search may leave earlier trips available. When layers stand alone, repeat the requests needed in each and count each separately. If the system uses one ordered list, give the proposed order and explain each fallback.

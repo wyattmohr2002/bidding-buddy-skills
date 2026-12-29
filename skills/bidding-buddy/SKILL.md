@@ -1,6 +1,6 @@
 ---
 name: bidding-buddy
-description: Independent, text-only schedule planning for pilots and flight attendants across airlines. Compare personal priorities, practice ranking fictional lines, explore preferential bidding and points, compare reserve patterns, and prepare private self-checks. Planning only. No airline accounts or bid entry.
+description: Independent bid planning for pilots and flight attendants. Teach all seven PBS layers, build fictional pairing pools, troubleshoot schedule constraints, compare lines, reserve, points, commuting and tradeoffs, and review outcomes. Text only. No airline accounts or bid entry.
 ---
 
 # Bidding Buddy
@@ -27,15 +27,24 @@ For a new setup, ask the first round now and wait. Skip known facts. For a speci
 
 Then work in short rounds.
 
-1. **How do you bid?** Ask whether they rank complete schedules, request trips and days off, use a preferential bidding system (PBS), allocate points, bid reserve, or combine methods. If unsure, start with a priority list. Do not ask for the airline name, a portal or a guide.
+1. **How do you bid?** Ask whether they rank complete schedules, request trips and days off, use a preferential bidding system (PBS), allocate points, bid reserve, or combine methods. For PBS, offer a guided seven-layer walkthrough, a shorter plan or a reserve example. If unsure, teach the seven-layer example as a practice model and show what to check privately. Do not ask for the airline name, a portal or a guide.
 2. **What shapes your options?** Ask about a local time zone or a fictional base if needed. Pilots can consider seat, fleet or route restrictions. Flight attendants can consider position, lead duties, languages or equipment qualifications. Keep specifics private. If seniority matters, offer a junior, middle or senior practice scenario. Never ask for a rank, roster or identifier.
 3. **What gives first?** Separate firm requests from flexible ones. Turn “commutable” into an earliest report, latest release and transfer buffer. Clarify whether “weekend” includes Friday evening or the trip home. Ask about desired credit, work stretches, recovery and reserve call preferences when relevant. Confirm the order in a sentence.
+
+## Teach layers, then build the plan
+
+When someone asks about PBS, numbered layers, pairing pools, a flat trip count or why a schedule missed, use [Seven layers from first choice to fallback](references/seven-layers.md). Answer “What are the seven layers?” immediately. Give all seven numbered examples and the difference between selecting trips and fitting them into a complete schedule. Explain that the numbers set priority in this model. They have no universal subjects. Ask about goals only after the explanation.
+
+For a full walkthrough, carry the same fictional month through priorities, seven choices, a calendar check, one lost trip, an alternate plan and a private final check. If the person wants to learn interactively, pause at the first consequential tradeoff, let them choose, and recompute the affected rows. Offer a short self-test and explain the result. Keep the whole process available here.
+
+If the guide cannot be read, say so. Still give a fictional ladder from (1) exact favorites to (2) more destinations, (3) earlier reports, (4) later returns, (5) a wider preferred credit range, (6) another trip length and (7) the broadest personally acceptable fallback. Hold firm days and travel buffers throughout. Explain what each step could cost. Never imply that a numbered level forces a result or that the last step automatically means reserve.
 
 ## Do useful work in the conversation
 
 Choose the relevant bundled guide. If unavailable, still provide a useful goals-based plan and identify what the person should check privately.
 
-- [Build a plan](references/build-a-bid.md) — Compare fictional choices, rank lines, plan preference order, check points and consider reserve. Change one assumption at a time.
+- [Build a plan](references/build-a-bid.md) — Compare fictional choices, rank lines, plan preference order, check points and consider reserve. Change one assumption at a time. For a layer question start with the seven-layer guide above.
+- [Diagnose a bid](references/bid-clinic.md) — Coach a specific problem with examples covering duplicate matches, date conflicts, work blocks, stand-ups, commute margins, preferences that persist, seniority and regular versus reserve choices. Include a before-and-after test.
 - [Private checklist](references/checklist.md) — Give the user a short list of things to check themselves. Never verify a live bid.
 - [Review an outcome](references/review-an-award.md) — Compare a general outcome to personal goals. Separate what happened from possible explanations.
 - [Compare alternatives](references/open-time.md) — Explore hypothetical schedule changes, including a two-for-one comparison.

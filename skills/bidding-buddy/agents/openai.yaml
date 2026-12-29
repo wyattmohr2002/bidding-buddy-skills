@@ -1,4 +1,4 @@
 interface:
   display_name: "Bidding Buddy"
-  short_description: "Independent bid planning for pilots and cabin crew"
-  default_prompt: "Use $bidding-buddy to plan a schedule from my goals and fictional examples. Ask my crew role and top priority."
+  short_description: "Learn seven PBS layers and compare schedule choices"
+  default_prompt: "Use $bidding-buddy to teach me all seven PBS layers with a fictional month. Show what changes and what stays protected, then adapt the plan to my priorities."
