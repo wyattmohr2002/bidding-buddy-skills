@@ -1,6 +1,6 @@
 # Private bid checklist
 
-Give the crew member the shortest checklist that fits their question. They perform every check independently. No reply, record, screen access or proof is needed.
+Give the crew member the shortest checklist that fits their question. The skill can cross-check relevant read-only views under [SKILL.md](../SKILL.md). The crew member performs every edit, save and final submission.
 
 ## Before deciding
 
