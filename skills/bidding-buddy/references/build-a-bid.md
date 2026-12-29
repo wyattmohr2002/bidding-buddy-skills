@@ -1,6 +1,6 @@
 # Build a bid the crew member can check
 
-Start with personal priorities. Use fictional schedules, labels and practice rules only. Keep the period, role and method consistent within an example. Give the crew member private questions for anything that would depend on their employer’s rules.
+Start with personal priorities. Use the official bidding information and options available through the read-only scope in [SKILL.md](../SKILL.md), or use clearly labeled fictional examples when that information is unavailable. Keep the period, role and method consistent. Never use this guide to enter or change a bid.
 
 ## Decide what gives first
 
@@ -10,9 +10,9 @@ Turn “weekends off” into dates. Check whether Friday evening, Monday morning
 
 Remind the person to check eligibility privately. For pilots this might include seat, fleet or an airport restriction. For flight attendants it might include cabin position, language or another qualification. In an exercise, label eligibility as assumed or unknown. Check whether a fictional position applies to the whole schedule or individual trips.
 
-## Compare fictional departures
+## Compare eligible options or fictional departures
 
-- Match each trip to a made-up code and start date, keeping repeated departures distinct. Flag missing times or dates.
+- Match each trip to its code and start date (use a made-up code for practice), keeping repeated departures distinct. Flag missing times or dates.
 - Check report through release in the stated time zones. Include intermediate legs, travel as a passenger for work, overnight returns, work across period boundaries, training, leave and other fixed duties. A Friday start can cost Saturday.
 - Track credited time, flying time, duty time, calendar days touched and nights away separately. Calculate in minutes. Confirm the units for decimal credit. Count preassigned credit once and use the scenario’s rule for trips crossing periods.
 - For split duties or overnight turns, use the classification defined in the example. Check times even when a filter appears to match. Compare weekday starts with trips entirely on weekdays. A Friday-to-Saturday trip passes only the first test.
