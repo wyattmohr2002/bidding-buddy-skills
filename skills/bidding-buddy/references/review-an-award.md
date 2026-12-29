@@ -1,36 +1,12 @@
-# Learn from a schedule
+# Measure a past bid
 
-Help a pilot or flight attendant turn a general outcome into a better plan for next time. Work entirely in conversation. The person can describe a preference or outcome in their own words, such as “I had plenty of days off but rarely had a whole weekend.” Keep employer information and actual schedule details private. Use invented examples for all comparisons. Do not request or inspect records, open accounts, enter bids or take any action outside the conversation.
+Compare the crew member’s own final saved/submitted bid with the original award for the same month, crew group and round. Read only the relevant authorized pages under the rules in [SKILL.md](../SKILL.md). Use the award explanation if available; do not infer a cause from an award alone. Note whether the bid was final or merely saved, and keep later changes separate.
 
-## Questions to think through privately
+## Score the priorities the person actually had
 
-Offer the few questions that fit. The person can keep their answers to themselves.
+1. Agree on measurable definitions before looking at the award: what counts as a whole weekend off, a commutable report/release, or a useful consecutive block of days off? Count reserve availability separately from fully free time.
+2. For each priority show **requested → awarded → difference**. Useful measures include protected dates met out of those requested, whole weekends off, credit, commutable trips out of trips with known timing, nights away, and reserve days. Mark unknowns and denominator exclusions explicitly. Use like-for-like month-over-month comparisons; report differences in crew group, period or bidding method.
+3. Separate observed facts from explanation. “Wanted three protected dates and got two” is an observation. Attribute the miss to a rule only when the official explanation supports it. Do not estimate future odds or claim another bid would have won.
+4. Give one adjustment for next month and the tradeoff it would create. Never make the adjustment in PBS.
 
-- What mattered most when you made the plan? Has that changed since?
-- Was your goal a particular pair of days together, a large total of days off or fewer stretches away from home?
-- Did a late return or an early start make a day off less useful? How much time would you want on either side?
-- Did the original schedule miss the goal, or did a later change affect it?
-- If you were on reserve, did being available for a call prevent your plans even when you never worked a trip?
-- Which compromise would you accept next time? Which one would defeat the purpose?
-
-## Compare two fictional outcomes
-
-Imagine a pilot or flight attendant who wants one uninterrupted weekend with family. These invented patterns cover two weekends. A free day means the whole day is free of work and call obligations.
-
-| Pattern | First weekend | Second weekend | Free weekend days | Whole weekends free |
-| --- | --- | --- | --- | --- |
-| Fern | Saturday free, Sunday busy | Saturday busy, Sunday free | 2 | 0 |
-| Meadow | Both days free | Both days busy | 2 | 1 |
-
-Meadow fits the stated goal. Fern could be better for someone who wants time with family every weekend. Both have the same total. If Meadow includes a Friday duty ending Saturday morning, the first weekend no longer counts as fully free. If Saturday is on call, it also fails this person’s definition.
-
-## Turn the lesson into a planning choice
-
-Use the approach that fits the person’s general preference. These are thinking exercises. Rules and available choices vary.
-
-- **Ranking prebuilt schedules.** Compare the complete patterns before ranking them in a practice exercise. Think about whether a less convenient trip elsewhere in Meadow is worth the full weekend.
-- **Points or preferences.** Imagine giving one point for every free weekend day. Fern and Meadow tie. Giving one extra point for a complete weekend breaks that tie. This is a personal way to compare options, with no claim about how an employer scores them.
-- **Layers of choices.** Imagine starting with complete weekends and accepting isolated days later. Decide whether that fallback still has value. Keep a firm requirement in every practice option.
-- **Reserve.** Count time spent available for a call separately from time entirely free. Decide which one matters for the goal.
-
-Finish with one plain statement of what worked, what fell short and one change to consider. For example, “Next time, I’ll compare whole weekends first and use total days off to break a tie.” Leave the cause of an actual award unknown. A general outcome cannot establish seniority effects, demand, eligibility or future odds.
+**Fictional example:** Three protected dates requested, two awarded; 2/3 met. Two whole weekends requested, one awarded. Credit target 75:00, awarded 77:30, +2:30. If no award explanation is available, the reason for the misses is unknown. Next time, consider ranking whole weekends above extra credit if that is still your priority.
